@@ -5,6 +5,12 @@ data/apps.json
 # 个人配置（含你装了哪些软件，不要提交）
 config.json
 
+# 分享图（基于真实数据生成，含本人的软件清单，不公开）
+*.png
+*.jpg
+*.jpeg
+!docs/screenshots/*.png
+
 # 系统垃圾
 .DS_Store
 __pycache__/
