@@ -1,0 +1,32 @@
+{
+  "_comment": "复制成 config.json 再改。config.json 已在 .gitignore 里，不会被提交。分类、描述都可以留空，留空时用自动分类和空描述。",
+
+  "title": "我的年度软件盘点",
+  "author": "",
+  "year": 2026,
+
+  "mosaic_sort": "frequency",
+
+  "display_names": {
+    "someapp": "Some App",
+    "anotherapp": "Another App"
+  },
+
+  "categories": {
+    "AI 助手 & Agent": ["App A", "App B"],
+    "终端 & Shell": ["Terminal", "Kitty"],
+    "网络 & 代理": ["ProxyClient"]
+  },
+
+  "descriptions": {
+    "App A": "一句话说明它是干什么的。",
+    "App B": "再一句话。"
+  },
+
+  "notes": [
+    {
+      "title": "说点什么",
+      "body": "<p>这里可以写你自己的观察。统计数字可以用变量自动填，比如总共装了 {total} 个、{total_gb} GB，其中 {alive} 个最近一个月用过。</p>"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# 生成的产物
+outputs/
+data/apps.json
+
+# 个人配置（含你装了哪些软件，不要提交）
+config.json
+
+# 系统垃圾
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 临时文件
+tmp/
+*.log
